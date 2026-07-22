@@ -1,20 +1,79 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ATELIER — Independent Digital Craft & 3D WebGL Studio
 
-# Run and deploy your AI Studio app
+Atelier is an independent creative studio bridging Scandinavian structural order with Japanese digital precision. We design brand identities, 3D WebGL experiences, and spatial digital platforms.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/69ec3b9e-3341-4ede-b69a-914fca147d6d
+## 🛠️ Tech Stack
 
-## Run Locally
+- **Core**: React 19, TypeScript
+- **Styling**: Vanilla CSS (TailwindCSS enabled for utility workflows)
+- **Animations**: Motion, Lenis Smooth Scroll
+- **Icons**: Lucide React
+- **SEO & Metadata**: React Helmet Async
 
-**Prerequisites:**  Node.js
+---
 
+## 🚀 Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
+
+### Installation
+
+1. Clone the repository and navigate to the project directory:
+   ```bash
+   cd atelier-creative-studio
+   ```
+
+2. Install the package dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Set up your local environment variables:
+   Copy `.env.example` to `.env` (or `.env.local` if needed) and configure any environment variables.
+
+---
+
+## 💻 Development & Production
+
+- **Start Local Server**: Run the development server (served on port 3000):
+  ```bash
+  npm run dev
+  ```
+
+- **Production Build**: Programmatically generates a fresh XML sitemap and compiles the assets for production deployment:
+  ```bash
+  npm run build
+  ```
+
+- **Preview Production Build**:
+  ```bash
+  npm run preview
+  ```
+
+- **Lint Code**:
+  ```bash
+  npm run lint
+  ```
+
+---
+
+## 📁 Directory Structure
+
+```
+├── public/                  # Public static assets (robots.txt, sitemap.xml, social share images)
+├── scripts/                 # Utility scripts (generate-sitemap.js)
+├── src/
+│   ├── components/          # Reusable UI & Layout Components (Hero, Navbar, ErrorBoundary)
+│   ├── context/             # Global Context providers (EstimatorContext)
+│   ├── data/                # Static data and mock portfolios (portfolioData.ts)
+│   ├── App.tsx              # Main App entry and routing / SEO meta tags
+│   ├── index.css            # Base stylesheet containing styling system
+│   ├── main.tsx             # React entrypoint
+│   └── types.ts             # Global TypeScript interface definitions
+├── tsconfig.json            # TypeScript configuration
+└── vite.config.ts           # Vite configuration file
+```
